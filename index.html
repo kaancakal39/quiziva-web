@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiziva — Canlı Bilgi Yarışması &amp; Quiz Stüdyosu</title>
+  <style>
+    :root { --bg: #0f1024; --card: #1a1c38; --accent: #7c5cff; --accent2: #00d2ff; --text: #f4f5ff; --muted: #b5b8d9; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: radial-gradient(circle at top, #1f194d, var(--bg)); color: var(--text); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
+    .card { max-width: 640px; width: 100%; background: var(--card); border: 1px solid rgba(255,255,255,0.08); border-radius: 24px; padding: 40px 32px; text-align: center; box-shadow: 0 24px 60px rgba(0,0,0,0.45); }
+    .badge { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(124,92,255,0.2); color: #cbbdff; font-size: 13px; font-weight: 600; margin-bottom: 16px; }
+    h1 { font-size: 36px; margin-bottom: 12px; background: linear-gradient(90deg, #fff, var(--accent2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    p { color: var(--muted); line-height: 1.65; margin-bottom: 28px; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    a.btn { text-decoration: none; padding: 12px 22px; border-radius: 12px; font-weight: 700; font-size: 15px; transition: transform .15s ease; }
+    a.btn:hover { transform: translateY(-2px); }
+    .primary { background: linear-gradient(135deg, var(--accent), #5a3be8); color: #fff; }
+    .secondary { background: rgba(255,255,255,0.08); color: var(--text); border: 1px solid rgba(255,255,255,0.12); }
+    footer { margin-top: 28px; font-size: 13px; color: #8c90b8; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">Quiziva Mobil Uygulaması</span>
+    <h1>Quiziva</h1>
+    <p>Canlı çok oyunculu bilgi yarışması, Arena turnuvaları ve yapay zekâ destekli Quiz Stüdyosu. Arkadaşlarınla oda kur, yarış ve liderlik tablosunda yüksel.</p>
+    <div class="links">
+      <a class="btn primary" href="./privacy.html">Gizlilik Politikası &amp; KVKK</a>
+      <a class="btn secondary" href="./support.html">Destek &amp; İletişim</a>
+    </div>
+    <footer>&copy; 2026 Quiziva &bull; destek@quiziva.app</footer>
+  </main>
+</body>
+</html>
